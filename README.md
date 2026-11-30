@@ -20,7 +20,7 @@ This writes exactly `Treadmill` (9 bytes, no trailing newline) to `/output/entry
 OUTPUT_DIR=/tmp/out node main.ts
 ```
 
-The program is deterministic: every run writes byte-identical output.
+The program is deterministic: every run writes byte-identical output. Before writing, it self-checks the word — a single word of 1 to 16 characters, no whitespace — and on failure prints an error to stderr and exits non-zero without writing anything.
 
 ## Word choice: why Treadmill
 
